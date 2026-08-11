@@ -6,3 +6,19 @@ table, th, td{
     margin-bottom: 1rem;
 }
 
+.positive {
+    color: red;
+}
+
+.negative {
+    color: green;
+}
+
+
+.neutral {
+    color: blue;
+}
+
+.bold{
+    font-weight: bold;
+}
