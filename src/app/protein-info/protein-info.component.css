@@ -18,3 +18,7 @@ table, th, td{
 .neutral {
     color: blue;
 }
+
+.bold{
+    font-weight: bold;
+}
